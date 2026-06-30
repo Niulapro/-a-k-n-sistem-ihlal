@@ -1,0 +1,92 @@
+Uri: https://cdn.discordapp.com/embed/avatars/0.png
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\embed\avatars\0.png
+Content Type: image/png
+
+Uri: https://cdn.discordapp.com/embed/avatars/1.png
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\embed\avatars\1.png
+Content Type: image/png
+
+Uri: https://cdn.discordapp.com/embed/avatars/2.png
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\embed\avatars\2.png
+Content Type: image/png
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\css\all.min.css
+Content Type: text/css
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-brands-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-brands-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-regular-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-regular-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-solid-900.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-solid-900.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-v4compatibility.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-v4compatibility.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-v4compatibility.woff2
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\ajax\libs\font-awesome\6.4.0\webfonts\fa-v4compatibility.woff2
+Content Type: application/octet-stream
+
+Uri: https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Orbitron:wght@500;800;900&display=swap
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/firacode/v27/uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_D1sFVc.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\s\firacode\v27\uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_D1sFVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/firacode/v27/uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_NprFVc.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\s\firacode\v27\uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_NprFVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyKS6xpg.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyKS6xpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymxpg.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nymymxpg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/orbitron/v35/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\s\orbitron\v35\yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nysimxpg.ttf
+Content Type: font/ttf
+
+Uri: https://ikincielmakinealsat.com.tr/
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\index.htm
+Content Type: text/html
+
+Uri: https://ikincielmakinealsat.com.tr/Ilkay Sencan & Mahmut Orhan - Şaşkın (Official Audio).mp3
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\Ilkay Sencan & Mahmut Orhan - Şaşkın (Official Audio).mp3
+Content Type: audio/mp3
+
+Uri: https://ikincielmakinealsat.com.tr/script.js
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\script.js
+Content Type: application/javascript
+
+Uri: https://ikincielmakinealsat.com.tr/style.css
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\style.css
+Content Type: text/css
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447
+File Name: C:\Downloaded Web Sites\ikincielmakinealsat.com.tr\beacon.min.js\v833ccba57c9e4d2798f2e76cebdd09a11778172276447
+Content Type: text/javascript
+
